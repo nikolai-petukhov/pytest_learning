@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# pytest cache
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test & coverage reports
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Ignore CSV test data if it's not needed in repo
+# test_data.csv
